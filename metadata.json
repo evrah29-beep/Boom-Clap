@@ -1,0 +1,6 @@
+{
+  "name": "Lumière — Women's Fashion",
+  "description": "Fashion for every you. A modern women's fashion storefront featuring curated collections and an interactive hero experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
